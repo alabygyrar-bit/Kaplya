@@ -18,7 +18,7 @@ jobs:
           cp "$SRC" /tmp/index.html
           rm -rf www android node_modules package-lock.json capacitor.config.*
           mkdir www && cp /tmp/index.html www/
-          echo '{"name":"kaplya","version":"1.0.0","private":true,"dependencies":{"@capacitor/android":"^8.0.0","@capacitor/core":"^8.0.0","@capgo/capacitor-media-session":"^8.0.0"},"devDependencies":{"@capacitor/cli":"^8.0.0"}}' > package.json
+          echo '{"name":"kaplya","version":"1.0.0","private":true,"dependencies":{"@capacitor/android":"^8.0.0","@capacitor/core":"^8.0.0","@capacitor/app":"^8.0.0","@capacitor/local-notifications":"^8.0.0","@capgo/capacitor-media-session":"^8.0.0"},"devDependencies":{"@capacitor/cli":"^8.0.0"}}' > package.json
           echo '{"appId":"com.kaplya.player","appName":"Капля","webDir":"www","plugins":{"CapacitorHttp":{"enabled":true}}}' > capacitor.config.json
       - run: npm install
       - run: npx cap add android
